@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(122, 181, 233);
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+
+        
+       
+        
+
+        .div3{
+            margin: 0;
+            margin-bottom: 50px;
+            display: inline-block;
+        
+        }
+
+        img{
+            height: 100%;
+            width: 100%;
+            border-radius: 50px;
+
+        }
+        .start{
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+        .look{
+            margin: 0;
+            
+            margin-left: 1225px;
+            margin-bottom: 5px;
+            color: rgb(255, 255, 255);
+            
+        }
+
+        .live{
+            color: rgb(255, 255, 255);
+            margin: 0;
+            margin-top: 300px;
+            margin-left: 1230px;
+            /* margin-bottom: 5px; */
+        }
+
+        .work{
+            color: rgb(255, 255, 255);
+            margin: 0;
+            margin-left: 180px;   
+
+        }
+        .me{
+            margin: 0;
+            text-align: center;
+            color: rgb(129, 128, 128);
+        }
+        h4{
+            margin: 0;
+            text-align: center;
+            color: rgb(129, 128, 128);
+        }
+
+        .kpp{
+            margin: 0;
+            margin-top: 50px;
+            
+        }
+
+        .know{
+            color: white;
+            text-align: center;
+            
+        }
+
+        .knowc{
+            background-color: rgb(159, 205, 246);
+            padding: 10px;
+        }
+
+        .past, .present{
+            text-align: center;
+            color: white;
+            font-size: 30px;
+        }
+
+        .btndiv{
+            background-color: rgb(159, 205, 246);
+            padding: 45px;
+            margin-top: -72px;  
+        }
+
+        .welcome{
+            background-color: rgb(159, 205, 246);
+            padding: 45px;
+            margin-top: -80px;
+            width: 280px;
+        }
+
+        .btn{
+            background-color: white;
+            color: black;
+            width: 400px;
+            padding: 16px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 0;  
+            border: none;
+        }
+
+        .btn2{
+            background-color: white;
+            color: black;
+            width: 400px;
+            padding: 16px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 0;
+            border: none;
+        }
+
+        .btn3{
+            background-color: white;
+            color: black;
+            width: 400px;
+            padding: 16px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 0;
+            border: none;
+        }
+
+        .drop{
+            position: relative;
+            display:inline-block;
+            margin-top: 90px;
+            margin-left: 20px;
+        }
+
+        .drop2{
+            position: relative;
+            display: inline-block;
+            margin-top: 30px;
+            margin-left: 130px;
+            
+        }
+
+        .drop3{
+            position: relative;
+            display: inline-block;
+            margin-top: 30px;
+            margin-left: 130px;
+            
+        }
+        .drop-content{
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(black, 0.2);
+        }
+
+        .drop-content2{
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(black, 0.2);
+        }
+
+        .drop-content3{
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(black, 0.2);
+        }
+
+        .drop-content a{
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .drop-content2 a{
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .drop-content3 a{
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .drop-content a:hover{
+            background-color: black;
+        }
+
+        .drop-content2 a:hover{
+            background-color: black;
+        }
+
+        .drop-content3 a:hover{
+            background-color: black;
+        }
+
+        .drop:hover .drop-content {
+        display: block;
+        }
+
+        .drop2:hover .drop-content2{
+            display: block;
+        }
+
+        .drop3:hover .drop-content3{
+            display: block;
+        }
+
+        .drop:hover .btn {
+           background-color: black;
+           color: white;
+        }
+
+        .drop2:hover .btn2{
+            background-color: black;
+            color: white;
+        }
+
+        .drop3:hover .btn2{
+            background-color: black;
+            color: white;
+        }
+
+        .past:hover{
+            background-color: rgb(139, 194, 243);
+        }
+
+        .past:active{
+            background-color: white;
+            color: rgb(159, 205, 246);
+        }
+
+        .present:hover{
+            background-color: rgb(139, 194, 243);
+            width: 250px;
+        }
+
+        .present:active{
+            background-color: white;
+            color: rgb(159, 205, 246);
+        }
+
+        .past{
+            font-size: 25px;
+            height: 50px;
+            width: 150px;
+            margin-top: 40px;
+            margin-left: 680px;
+            color: white;
+            cursor: pointer;
+            background-color: rgb(159, 205, 246);
+            border: none;
+            border-radius: 8px;
+        }
+
+        .present{
+            font-size: 25px;
+            height: 50px;
+            width: 200px;
+            margin-top: 40px;
+            margin-left: 656px;
+            color: white;
+            cursor: pointer;
+            background-color: rgb(159, 205, 246);
+            border: none;
+            border-radius: 8px;
+            transition: width 1s ease 0s;
+        }
+
+        
+
+        .flwr{
+            width: 200px;
+            height: 200px;  
+        }
+
+        .flwr1{
+            width: 200px;
+            height: 200px;  
+        }
+        .flwrd{
+            display: inline-block;
+            margin-top: -150px;;
+            margin-left: 20px;
+            
+        }
+
+        .flwrd1{
+            display: inline-block;
+            margin-top: -150px;;
+            margin-left: 1050px;
+            
+        }
+
+        .flwrd {
+         animation: flwrd 5s infinite linear;
+}
+
+        @keyframes flwrd{
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .flwrd1 {
+         animation: flwrd1 5s infinite linear;
+}
+
+        @keyframes flwrd1{
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .deco{
+            width: 120px;
+            height: 100px;
+            margin-left: 220px;
+            margin-top: -80px;
+           
+        }
+
+        .wel{
+            color: white;
+            margin-left: 30px;
+            margin-top: -33px;
+        }
+
+       
+        
+
+
+
+        
+        
+    </style>
+
+    
+</head>
+<body>
+    
+    
+    <h1 class="start">Hi, My name is Poonam</h1>
+     
+    <h3 class="me">This Portfolio is created by Me</h3>
+    
+    <h4><I>Using HTML and CSS</I></h4>
+    <img class="deco" src="C:\Users\POONAM\Desktop\html css notes\decoimg1.png" alt="teddy">
+    
+    <div class="wel">
+    <h1>Well! well! Welcome</h1>
+    </div> 
+    
+    <div class="welcome"></div>
+    
+    <div class="kpp">
+    <div class="knowc"><h2 class="know">Know More About Me!</h2></div>
+    <button class="past">My Past</button>
+    <a href="present.html"><button class="present">My Present</button></a>
+
+    </div>
+    <div class="flwrd"><img class="flwr" src= "flower.png" alt="flower1"></div>
+    <div class="flwrd1"><img class="flwr1" src="C:\Users\POONAM\Desktop\html css notes\flower.png" alt="flower2"></div>
+    
+    <div>
+    <div class="drop">
+    <button class="btn">This is how I look!</button>
+        <div class="drop-content">
+            <a href="#"><img class="contim" src="thumbnail-1.webp" alt="thumb1"></a>
+        </div>
+    </div>
+
+    <div class="drop2">
+    <button class="btn2">This is how I look!</button>
+        <div class="drop-content2">
+            <a href="#"><img class="contim2" src="thumbnail-1.webp" alt="thumb2"></a>
+        </div>
+    </div>
+
+    <div class="drop3">
+    <button class="btn3">This is how I look!</button>
+        <div class="drop-content3">
+            <a href="#"><img class="contim3" src="thumbnail-1.webp"></a>
+        </div>
+    </div>
+    <div class="btndiv"></div>
+    </div>
+    
+    
+
+
+    
+    
+    
+</body>
+
+
+</html>
